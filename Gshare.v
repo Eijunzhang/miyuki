@@ -1,0 +1,3 @@
+module gshare();
+
+endmodule
